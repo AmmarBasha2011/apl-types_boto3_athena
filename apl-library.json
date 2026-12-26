@@ -1,0 +1,20 @@
+{
+  "name": "types_boto3_athena",
+  "package": "types-boto3-athena",
+  "version": "1.0.0",
+  "title": "مكتبة types_boto3_athena للغة APL",
+  "description": "مكتبة types_boto3_athena للغة APL. كلمات عربية للغة APL تلف حزمة types_boto3_athena.",
+  "entry": "types_boto3_athena_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "types-boto3-athena"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "types_boto3_athena"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-types_boto3_athena"
+}
