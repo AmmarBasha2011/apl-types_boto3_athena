@@ -1,3 +1,5 @@
+Last updated: 2026-12-26
+
 # مكتبة types_boto3_athena للغة APL
 
 مكتبة types_boto3_athena للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `types_boto3_athena`.
